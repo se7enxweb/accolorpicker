@@ -1,7 +1,7 @@
 {
-    "name": "informaticatrentina/accolorpicker",
-    "version": "1.1",
-    "description": "AC Color picker (COPY)",
+    "name": "se7enxweb/accolorpicker",
+    "version": "1.2",
+    "description": "An Exponential datatype that lets editors choose a color from a color picker toolbox.",
     "type": "exponential-extension",
     "authors": [
         {
